@@ -1,0 +1,69 @@
+# ==================== ROS2 编译产物（必须忽略） ====================
+build/
+install/
+log/
+# ROS 中间文件
+*.db
+*.pcd
+rosbag2_*/
+
+# ==================== Python / Conda 缓存 ====================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+*.egg-info/
+dist/
+build_py/
+# conda 环境缓存
+.conda/
+*.yml.lock
+
+# ==================== IDE 编辑器缓存 ====================
+# VSCode
+.vscode/
+*.code-workspace
+# 系统缓存
+.DS_Store
+Thumbs.db
+# vim
+*.swp
+*.swo
+# Qt/其他IDE
+*.user
+*.pro.user
+
+# ==================== 日志、临时文件 ====================
+*.log
+*.tmp
+*.bak
+*.zip
+*.tar.gz
+*.rar
+
+# ==================== Unity 仿真相关（你项目专用） ====================
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+*.unitypackage
+# 仿真大地图/模型资源（按需开启）
+# Assets/Models/*.fbx
+
+# ==================== Git 本地记录（不用上传） ====================
+.git/
+.gitignore.bak
+
+# ==================== 保留清单（白名单，不要忽略） ====================
+# 依赖清单必须上传
+!requirements.txt
+# ROS 源码包
+!src/
+# launch、参数配置文件
+!*.launch.py
+!*.yaml
+!package.xml
+!CMakeLists.txt
